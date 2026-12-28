@@ -3,21 +3,13 @@ import type { LegalDoc, LegalTable } from "@/content/legal";
 import { RichText } from "@/components/ui/RichText";
 import s from "./Legal.module.css";
 
-export function LegalArticle({
-  doc,
-  updatedLabel,
-}: {
-  doc: LegalDoc;
-  updatedLabel: string;
-}) {
+export function LegalArticle({ doc }: { doc: LegalDoc }) {
   return (
     // the documents are in English whatever the language of the page
-    <article className={s.article} lang="en">
+    <article className={`${s.article} ${doc.muted ? s.muted : ""}`} lang="en">
       <h2 className="h-section">{doc.title}</h2>
-      <p className={s.updated}>
-        {updatedLabel} {doc.updated}
-      </p>
-      <p className={s.lede}>{doc.lede}</p>
+      <p className={s.updated}>{doc.updated}</p>
+      {doc.showLede && <p className={s.lede}>{doc.lede}</p>}
 
       {doc.sections.map((section) => (
         <Fragment key={section.title}>
@@ -43,7 +35,7 @@ function Table({ table }: { table: LegalTable }) {
   return (
     <table role="table" className={s.table}>
       <thead role="rowgroup">
-        <tr role="row">
+        <tr role="row" style={{ gridTemplateColumns: table.columns }}>
           {table.head.map((title) => (
             <th key={title} role="columnheader" scope="col">
               {title}
@@ -53,7 +45,7 @@ function Table({ table }: { table: LegalTable }) {
       </thead>
       <tbody role="rowgroup">
         {table.rows.map((row) => (
-          <tr key={row[0]} role="row">
+          <tr key={row[0]} role="row" style={{ gridTemplateColumns: table.columns }}>
             {row.map((cell, i) => (
               <td key={i} role="cell" data-label={table.head[i]}>
                 <RichText>{cell}</RichText>

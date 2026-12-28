@@ -69,7 +69,6 @@
 
 .hero h1 {
   max-width: 880px;
-  text-wrap: balance;
 }
 
 .eyebrow {
@@ -111,6 +110,11 @@
   display: grid;
   gap: 8px;
   padding: 24px;
+}
+
+/* the middle card is muted in every frame of the design */
+.different li:nth-child(2) h3 {
+  color: var(--text-secondary);
 }
 
 .about p {
@@ -239,10 +243,6 @@
     text-align: left;
   }
 
-  .hero h1 {
-    text-wrap: wrap;
-  }
-
   .buttons,
   .start {
     flex-direction: column;
@@ -319,7 +319,6 @@
   /* the design breaks the line before "for Apple Ads?", not in the middle */
   .hero h1 {
     max-width: 960px;
-    text-wrap: wrap;
   }
 
   .different > ul {

@@ -7,9 +7,9 @@ import { links, supportEmail } from "@/lib/links";
 import s from "./Footer.module.css";
 
 const COMPETITORS = [
-  { name: "AppTweak", slug: "apptweak" },
   { name: "Asapty", slug: "asapty" },
   { name: "SplitMetrics", slug: "splitmetrics" },
+  { name: "AppTweak", slug: "apptweak" },
   { name: "MobileAction", slug: "mobileaction" },
 ];
 
@@ -87,7 +87,7 @@ export function Footer({
           <Column title={copy.compare} id="compare">
             {COMPETITORS.map((c) => (
               <a key={c.slug} href={links.versus(c.slug)}>
-                Promobile vs {c.name}
+                vs {c.name}
               </a>
             ))}
           </Column>
@@ -97,6 +97,8 @@ export function Footer({
             <a href={links.terms}>{copy.terms}</a>
             <a href={links.refunds}>{copy.refunds}</a>
             <a href={links.cookies}>{copy.cookies}</a>
+            <a href={links.dpa}>{copy.dpa}</a>
+            <a href={links.sla}>{copy.sla}</a>
             <CookieSettings>{copy.cookieSettings}</CookieSettings>
           </Column>
         </div>

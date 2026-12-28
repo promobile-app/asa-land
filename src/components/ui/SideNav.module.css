@@ -15,6 +15,9 @@
 
 .nav ul {
   position: relative;
+}
+
+.nav p + ul {
   margin-top: 12px;
 }
 
@@ -67,10 +70,13 @@
     display: none;
   }
 
+  .nav p + ul {
+    margin-top: 0;
+  }
+
   .nav ul {
     display: flex;
     gap: 16px;
-    margin-top: 0;
     padding-inline: var(--gutter);
     overflow-x: auto;
     overscroll-behavior-x: contain;

@@ -18,10 +18,12 @@ export const legalDocs: LegalDoc[] = [terms, privacy, refunds, cookies, dpa, sla
  * keep their own titles. A document missing here is listed by its title.
  */
 export const legalNavNames: Record<string, string> = {
-  terms: "Terms of Service",
+  terms: "Terms of Use",
   privacy: "Privacy policy",
   refunds: "Refund policy",
   cookies: "Cookies",
+  dpa: "DPA",
+  sla: "SLA",
 };
 
 export type { LegalDoc, LegalTable } from "./types";

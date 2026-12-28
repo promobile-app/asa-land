@@ -13,6 +13,7 @@ export function LegalNav({
   return (
     <SideNav
       label={label}
+      heading={false}
       items={docs.map(({ slug, title }) => ({ href: `/legal/${slug}`, title }))}
       current={usePathname()}
     />

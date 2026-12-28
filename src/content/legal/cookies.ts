@@ -4,12 +4,13 @@ export const cookies: LegalDoc = {
   slug: "cookies",
   title: "Cookie Policy",
   lede: "The cookies and similar technologies the site and the app use.",
-  updated: "September 4, 2026",
+  showLede: true,
+  updated: "Last updated September 4, 2026",
   sections: [
     {
       title: "1. What this Policy covers",
       body: [
-        '1.1 This Policy applies to our marketing website promobile.app (the "Website") and our product at client.promobile.app (the "Service", as defined in our [Terms](/legal/terms)). promobile is built by MAS & Co LLC, Yerevan, Armenia ("we", "us"), the controller for cookies and usage statistics on our own pages. How we process Customer Data on your behalf is governed by the Terms and the [Data Processing Addendum](/legal/dpa), not this Policy. promobile is an Apple Search Ads automation tool that works on top of your Apple Ads (formerly Apple Search Ads) account; promobile is not affiliated with or endorsed by Apple Inc.',
+        '1.1 This Policy applies to our marketing website promobile.app (the "Website") and our product at ads.promobile.app (the "Service", as defined in our [Terms](/legal/terms)). promobile is built by MAS & Co LLC, Yerevan, Armenia ("we", "us"), the controller for cookies and usage statistics on our own pages. How we process Customer Data on your behalf is governed by the Terms and the [Data Processing Addendum](/legal/dpa), not this Policy. promobile is an Apple Search Ads automation tool that works on top of your Apple Ads (formerly Apple Search Ads) account; promobile is not affiliated with or endorsed by Apple Inc.',
         "1.2 This Policy is part of our [Privacy Policy](/legal/privacy). If the two differ on cookies, this Policy applies.",
       ],
     },
@@ -32,8 +33,9 @@ export const cookies: LegalDoc = {
       title: "4. Cookies we use",
       body: [
         "4.1 Website (promobile.app). The Website currently sets no cookies that require consent and no analytics or advertising tags. If we add analytics there, the banner and the table below will appear on the Website too.",
-        "4.2 Service (client.promobile.app).",
+        "4.2 Service (ads.promobile.app).",
         {
+          columns: "1.3fr 1fr 1.8fr 1.2fr 1.2fr",
           head: ["Name", "Provider", "Purpose", "Category", "Duration"],
           rows: [
             [

@@ -25,9 +25,9 @@ export const en: Content = {
 
   hero: {
     title: "Apple Ads campaign management\nand automation platform",
-    subtitle: "Every feature included. No minimum fee. Free trial for 30 days or more.",
+    subtitle: "Every feature included. No minimum fee. 30 days free trial for approved teams",
     primary: "Book a demo",
-    secondary: "Start for free",
+    secondary: "Request a trial",
     loopAlt:
       "Promobile Keywords table: a rule cut three CPT bids, each old bid struck through next to the new one.",
     loopCaption: "Live product dashboard",
@@ -46,7 +46,7 @@ export const en: Content = {
       },
       {
         title: "Cohorts to day 370",
-        body: "ROAS per keyword in nine windows, refunds subtracted, past the point where the most tools in the category stop.",
+        body: "Track keyword cohorts for up to 370 days after install and see how ROAS changes over time.",
         alt: "Revenue cohorts table: ROAS by day after install for monthly cohorts, from day 1 to day 370.",
       },
       {
@@ -475,10 +475,10 @@ export const en: Content = {
 
   cta: {
     title: "Spend less time\non bids, more on growth",
-    lede: "Free during the trial, then $149 a month plus 2% of ad spend. No minimums, no seat fees.",
+    lede: "30-day free trial for approved teams, then $149 a month plus 2% of ad spend. No minimums, no seat fees.",
     pricing: "See pricing",
     primary: "Book a demo",
-    secondary: "Start for free",
+    secondary: "Request a trial",
   },
 
   notFound: {
@@ -561,9 +561,7 @@ export const en: Content = {
 
   legal: {
     title: "Legal",
-    lede: "The terms and policies that apply when you use Promobile.",
     listLabel: "Legal documents",
-    updated: "Last updated",
   },
 
   cookies: {
@@ -595,9 +593,11 @@ export const en: Content = {
     compare: "Compare",
     legal: "Legal",
     privacy: "Privacy policy",
-    terms: "Terms of Service",
+    terms: "Terms of Use",
     refunds: "Refund policy",
     cookies: "Cookies",
+    dpa: "DPA",
+    sla: "SLA",
     cookieSettings: "Cookie settings",
     builtBy: "Built by MAS & Co LLC, Yerevan, Armenia",
     rights: "Copyright © Promobile, 2026",

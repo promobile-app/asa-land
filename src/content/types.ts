@@ -194,10 +194,7 @@ export type Content = {
   /** The page around the documents; the documents are in content/legal. */
   legal: {
     title: string;
-    lede: string;
     listLabel: string;
-    /** Runs into the date. */
-    updated: string;
   };
 
   /** The cookie banner and its preferences, worded as in AppInstalls. */
@@ -227,6 +224,8 @@ export type Content = {
     terms: string;
     refunds: string;
     cookies: string;
+    dpa: string;
+    sla: string;
     cookieSettings: string;
     builtBy: string;
     rights: string;

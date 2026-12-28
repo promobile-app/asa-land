@@ -4,7 +4,6 @@ import { hasLocale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 
 import { routing } from "@/i18n/routing";
-import { getContent } from "@/content";
 import { legalDocs } from "@/content/legal";
 import { LegalArticle } from "@/components/legal/LegalArticle";
 import { notFoundMetadata, pageMetadata } from "@/lib/metadata";
@@ -36,5 +35,5 @@ export default async function LegalDocPage({ params }: Props) {
   if (!hasLocale(routing.locales, locale) || !doc) notFound();
   setRequestLocale(locale);
 
-  return <LegalArticle doc={doc} updatedLabel={getContent(locale).legal.updated} />;
+  return <LegalArticle doc={doc} />;
 }

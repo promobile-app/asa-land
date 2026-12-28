@@ -18,7 +18,7 @@ export function CompareTable({
   prices: [string, string];
 }) {
   return (
-    <section className={`wrap sec ${s.compare}`} aria-labelledby="compare-title">
+    <section className={`wrap sec ${s.compare} ${table.compact ? s.compact : ""}`} aria-labelledby="compare-title">
       <h2 className={`h-section ${s.title}`} id="compare-title">
         {table.title}
       </h2>

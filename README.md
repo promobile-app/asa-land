@@ -129,7 +129,7 @@ the strings a client component actually needs cross the server boundary.
 | Bento | hover | a blue field comes up behind the window |
 | AI chat | on screen | types a prompt, answers, moves to the next tab; click or arrow keys take over |
 | Team chat | on screen | messages arrive one by one, and start over on the way back |
-| FAQ | hover or click | height auto; the plus turns into a cross |
+| FAQ | click | every answer starts open, as in the design; height auto, the cross turns into a plus |
 | Book a demo | submit | a toast rises from the bottom and leaves after 6 s; hover or focus holds it |
 
 With reduced motion nothing plays by itself and transitions are instant. The
@@ -158,8 +158,8 @@ somebody picks a value. It is sent as is and never flagged as missing.
 `/pricing`. The copy is in `src/content/pricing.ts`, in English for every
 language. It repeats what the terms promise, so change it together with them.
 
-The Yearly switch starts on, as in the design, and changes the price on the card,
-the note in the head of the table and the Price row. "Talk to sales" opens a short
+The Yearly switch starts on, as in the design, and changes the price on the card
+only: the table shows the monthly price either way, as every frame does. "Talk to sales" opens a short
 form that posts to `/api/demo` with `source: "Talk to sales (pricing)"`; the team's
 chat titles the request by it. Its frames are on the page "Log In & Book a demo".
 
@@ -182,8 +182,11 @@ The phone has room for one plan of the competitor; the switch over the table is 
 pair of radio buttons and `:has()`, no script. The pictures are drawn in CSS at the
 size of the Figma frame and scaled with their plate by container units.
 
-"Migrate now" at the top leads down to the steps; under the steps it opens the
-wait-list form, as accounts are opened on request.
+"Migrate now" under the steps opens the wait-list form, as accounts are opened on
+request.
+
+The table of Asapty is set smaller at 1280 than the other three (`table.compact`),
+and the middle card of "What makes Promobile different" is grey: both as drawn.
 
 ## Blog
 
@@ -203,10 +206,6 @@ this page" (`shortHeadings`). They win over the CMS: to change the day of such a
 post, change it there. Without them a post shows its CMS cover, title, day, numbers
 and full headings.
 
-The closing call and the "Terms of Service" link of the footer are worded here as in
-the blog frames (`cta`, `terms`). Every other page takes them from `en.ts`, where they
-follow the terms: a trial there is on request.
-
 ## 404
 
 `app/[locale]/not-found.tsx`. Next shows it only for addresses some route has
@@ -223,7 +222,8 @@ tabs, as on the phone.
 
 The documents are in `src/content/legal/`, one file each, in English for every
 language: the texts themselves say that the English version prevails. The only
-markup is `[label](href)`. To add a document, add its file to `index.ts`; the
+markup is `[label](href)`. `muted` and `showLede` repeat what the frames of some
+documents do and others do not; `columns` are the widths of a table. To add a document, add its file to `index.ts`; the
 list, the route and the sitemap follow. Change `updated` together with the text.
 
 ## Wait list

@@ -70,7 +70,8 @@
   grid-template-columns: 1fr 200px 260px 200px;
   gap: 48px;
   align-items: start;
-  min-height: 196px;
+  /* the design's height: a longer list runs into the space below it */
+  height: 196px;
   margin-top: 80px;
 }
 
@@ -197,6 +198,7 @@
   .columns {
     grid-template-columns: repeat(3, 1fr);
     gap: 40px 32px;
+    height: auto;
   }
 
   .brand {
@@ -237,6 +239,7 @@
   .lede {
     font-size: 16px;
     line-height: 24px;
+    text-wrap: wrap;
   }
 
   .more {
@@ -264,7 +267,7 @@
     align-items: flex-start;
     gap: 4px;
     margin-top: 56px;
-    padding-block: 40px;
+    padding-block: 24px;
   }
 }
 
@@ -296,10 +299,11 @@
   }
 
   .columns {
-    grid-template-columns: repeat(4, auto);
+    grid-template-columns: repeat(3, auto) 84px;
     justify-content: space-between;
     gap: 40px;
-    min-height: 0;
+    height: 206px;
+    white-space: nowrap;
     margin-top: 64px;
   }
 

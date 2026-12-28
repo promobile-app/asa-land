@@ -73,11 +73,10 @@ export function PlanPicker({ copy }: { copy: Copy }) {
 
       <CompareTable
         copy={copy.table}
-        yearly={yearly}
         plans={[
           {
             name: standard.name,
-            note: copy.table.notes[yearly ? "yearly" : "monthly"],
+            note: copy.table.notes.standard,
             action: (
               <Button
                 size="sm"

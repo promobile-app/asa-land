@@ -4,7 +4,7 @@ export const refunds: LegalDoc = {
   slug: "refunds",
   title: "Refund Policy",
   lede: "When and how you can get your money back.",
-  updated: "December 14, 2026",
+  updated: "Effective date: December 15, 2026",
   sections: [
     {
       title: "1. Scope",
@@ -18,27 +18,28 @@ export const refunds: LegalDoc = {
     {
       title: "2. How billing works",
       body: [
-        "Standard Plan monthly: $149/mo + 2% of Spend. Standard Plan annual: $1,490/yr + the same 2% of Spend, charged monthly. Your monthly Billing Date is the day of the month on which the paid subscription was activated (Terms 8.4). Each monthly Billing Date charges the Base Fee for the month ahead plus the Usage Fee for the period just ended (annual plan: Usage Fee only). Enterprise billing follows the Enterprise Order. We prorate Base Fees where this Policy, the Terms or the Enterprise Order provides for it.",
+        "Core Plan monthly: $149/mo + 2% of Spend. Core Plan annual: $1,490/yr + the same 2% of Spend, charged monthly. Your monthly Billing Date is the day of the month on which the paid subscription was activated (Terms 8.4). Each monthly Billing Date charges the Base Fee for the month ahead plus the Usage Fee for the period just ended (annual plan: Usage Fee only). Enterprise billing follows the Enterprise Order. We prorate Base Fees where this Policy, the Terms or the Enterprise Order provides for it.",
+        "Free trials are offered at our discretion. The standard free trial is 30 days. We may agree to a longer free period, for example when you switch from another tool. Its length is confirmed to you in writing before it starts. No Base Fee or Usage Fee accrues during a free trial.",
       ],
     },
     {
       title: "3. Monthly subscription",
       body: [
-        "3.1 A charged Standard Plan monthly Base Fee is refundable only as provided in sections 7, 8 and 12.1, the Terms or applicable law.",
+        "3.1 A charged Core Plan monthly Base Fee is refundable only as provided in sections 7, 8 and 12.1, the Terms or applicable law.",
         "3.2 The Owner or an Admin can cancel any time in Subscription settings. Access continues to the end of the paid month; the final charge is the Usage Fee for that last period only.",
       ],
     },
     {
       title: "4. Annual subscription",
       body: [
-        "4.1 On the Standard Plan, you can request a full refund of the annual Base Fee within 14 days of an annual charge for a new subscription, a switch from monthly or a renewal. Usage Fees accrued through the effective refund date remain due and are settled separately. The refund ends the paid subscription, unless you choose to continue on a monthly subscription at the rate you accept for the switch. If the subscription ends, the Workspace becomes Inactive and section 8.13 of the Terms applies if you resubscribe. Each Workspace can use this refund once.",
-        "4.2 After 14 days, voluntary cancellation of the Standard Plan does not entitle you to a refund of the annual Base Fee. The exceptions under sections 7, 8 and 12.1, the Terms and applicable law still apply. You can switch to monthly instead, effective at the end of the paid year. We email you 14 and 3 days before each renewal.",
+        "4.1 On the Core Plan, you can request a full refund of the annual Base Fee within 14 days of an annual charge for a new subscription, a switch from monthly or a renewal. Usage Fees accrued through the effective refund date remain due and are settled separately. The refund ends the paid subscription, unless you choose to continue on a monthly subscription at the rate you accept for the switch. If the subscription ends, the Workspace becomes Inactive and section 8.13 of the Terms applies if you resubscribe. Each Workspace can use this refund once.",
+        "4.2 After 14 days, voluntary cancellation of the Core Plan does not entitle you to a refund of the annual Base Fee. The exceptions under sections 7, 8 and 12.1, the Terms and applicable law still apply. You can switch to monthly instead, effective at the end of the paid year. We email you 14 and 3 days before each renewal.",
       ],
     },
     {
       title: "5. Usage Fee",
       body: [
-        "5.1 Spend is defined in Terms 8.3. On the Standard Plan, we charge 2% of all ad spend Apple Ads reports for the connected accounts and campaign groups within the access you grant during an active paid connection. The calculation includes manual campaigns, campaigns without automation and read-only connections. Restrict access in Apple Ads to exclude a campaign group. The Enterprise Order states the applicable rate and any agreed change to billing scope.",
+        "5.1 Spend is defined in Terms 8.3. On the Core Plan, we charge 2% of all ad spend Apple Ads reports for the connected accounts and campaign groups within the access you grant during an active paid connection. The calculation includes manual campaigns, campaigns without automation and read-only connections. Restrict access in Apple Ads to exclude a campaign group. The Enterprise Order states the applicable rate and any agreed change to billing scope.",
         "5.2 We compute the Usage Fee from the Spend Apple reports as of 00:00 UTC on the Billing Date. Later reports or restatements by Apple don't change the charge, except that if Apple credits you for invalid traffic on Spend we billed, send us Apple's credit notice within 30 days and we credit the Usage Fee on the credited amount.",
         "5.3 If you believe a Usage Fee doesn't match Apple's data as of the Billing Date, tell us within 30 days of the charge and point us to your Apple Ads reports; if we got it wrong, we refund the difference under section 7. After 30 days the computation is treated as accepted.",
       ],
@@ -59,10 +60,10 @@ export const refunds: LegalDoc = {
       title: "8. Service issues and early termination",
       body: [
         "8.1 Automation defects. If, because of a defect in promobile, a rule ran contrary to its configuration or failed to run when its conditions were met, tell us within 30 days with the rule name and dates. We review the Activity log with you and share it. If we confirm the defect, we refund the Usage Fee on the affected Spend and may credit more at our discretion, up to the liability cap in the Terms (the greater of fees paid in the preceding 12 months and $1,000). Ad spend itself is billed by Apple and isn't reimbursed by us; Spend from rules that ran as you configured them is yours.",
-        "8.2 Downtime. Terms 9.4 governs the Standard Plan credit. The Enterprise Uptime SLA governs all Enterprise availability credits and claim deadlines.",
+        "8.2 Downtime. Terms 9.4 governs the Core Plan credit. The Enterprise Uptime SLA governs all Enterprise availability credits and claim deadlines.",
         "8.3 Termination by promobile. If we end your subscription under Terms 9.3 or discontinue the Service, we refund the unused portion of the prepaid Base Fee. No separate refund request is required. Usage Fees accrued to the effective end date remain due, subject to any corrections.",
         "8.4 Refund when promobile materially breaches the agreement. If you terminate the affected subscription or Order because we materially breached our obligations, and you follow the notice and cure procedure in Terms 9.7, we refund the prepaid Base Fee for the unused service period. We waive future Base Fees and early termination charges. The 14-day window and one-refund limit in section 4.1 apply only to the separate voluntary annual refund. The same unused-period refund applies when the DPA or Enterprise SLA independently gives you a right to terminate with a refund. Accrued Usage Fees remain due, subject to any corrections or refunds otherwise due.",
-        "8.5 Calculation. The refund is based on the Base Fee actually paid after discounts. For an annual Standard Plan, each subscription month represents one twelfth of that annual fee, or $1,490 ÷ 12 at the standard price. We refund the applicable share for each full unused month and a daily share of any unused part of a month, measured against the number of days in that subscription month. Month boundaries use the day number of the start date, or the last day in a month without that number. A day counts as unused if it starts at or after the effective time of termination, measured in UTC. We round once to cents at the end. For example, if the subscription ends exactly after five full months at the standard annual price, the remaining seven months are worth $869.17. For a monthly plan, the refund is based on the unused days of the paid month. For Enterprise, the same method applies to the actual prepaid Base Fee and covered term, subject to the Enterprise Order. The calculation excludes Apple ad spend and separately accrued Usage Fees. We adjust applicable taxes with the corresponding refund.",
+        "8.5 Calculation. The refund is based on the Base Fee actually paid after discounts. For an annual Core Plan, each subscription month represents one twelfth of that annual fee, or $1,490 ÷ 12 at the standard price. We refund the applicable share for each full unused month and a daily share of any unused part of a month, measured against the number of days in that subscription month. Month boundaries use the day number of the start date, or the last day in a month without that number. A day counts as unused if it starts at or after the effective time of termination, measured in UTC. We round once to cents at the end. For example, if the subscription ends exactly after five full months at the standard annual price, the remaining seven months are worth $869.17. For a monthly plan, the refund is based on the unused days of the paid month. For Enterprise, the same method applies to the actual prepaid Base Fee and covered term, subject to the Enterprise Order. The calculation excludes Apple ad spend and separately accrued Usage Fees. We adjust applicable taxes with the corresponding refund.",
         "8.6 Payment. We issue refunds under 8.3, 8.4 and 12.1 within 30 calendar days after termination takes effect. If the original payment method is unavailable, we promptly request any details needed to pay under 1.3. The time awaiting those details does not count toward the deadline. The final statement shows the refund and any accrued Usage Fee separately.",
       ],
     },
