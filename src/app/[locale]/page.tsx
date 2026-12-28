@@ -63,7 +63,7 @@ export default async function LandingPage({
         <Mcp copy={c.mcp} />
         <Team copy={c.team} />
         <Press copy={c.press} />
-        <Faq copy={c.faq} />
+        <Faq copy={c.faq} variant="home" />
       </main>
 
       <Footer copy={c.footer} languageGroup={c.nav.languageGroup}>

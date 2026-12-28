@@ -23,6 +23,8 @@ export const links = {
   terms: "/legal/terms",
   refunds: "/legal/refunds",
   cookies: "/legal/cookies",
+  dpa: "/legal/dpa",
+  sla: "/legal/sla",
 
   email: "mailto:hello@promobile.app",
   support: `mailto:${supportEmail}`,

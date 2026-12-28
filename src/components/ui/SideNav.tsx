@@ -7,10 +7,13 @@ import s from "./SideNav.module.css";
 /** A list next to the text; a strip of tabs where there is no room for one. */
 export function SideNav({
   label,
+  heading = true,
   items,
   current,
 }: {
   label: string;
+  /** Whether the label also stands over the list. */
+  heading?: boolean;
   /** Other pages, or `#sections` of this one. */
   items: { href: string; title: string }[];
   /** The href of the open one. */
@@ -33,7 +36,7 @@ export function SideNav({
 
   return (
     <nav className={s.nav} aria-label={label}>
-      <p aria-hidden="true">{label}</p>
+      {heading && <p aria-hidden="true">{label}</p>}
       <ul ref={list}>
         {items.map(({ href, title }) => {
           const open = href === current;

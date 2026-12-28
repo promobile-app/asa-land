@@ -1,13 +1,13 @@
 /**
  * The /pricing page, in English like the legal texts. `[label](href)` links and
- * line breaks are honoured in the answers, links in the names of the rows too; `#sales` opens the sales form.
+ * line breaks are honoured in the answers, links in the names of the rows too; `#sales` opens the sales form and `#trial` the wait list.
  */
 
 /** A tick, a dash, or the value in words. */
 export type Cell = boolean | string;
 
-/** The feature, its grey second line ("" for none), Standard, Enterprise. */
-export type Row = [title: string, sub: string, standard: Cell, enterprise: Cell];
+/** The feature, its grey second line ("" for none), Core, Enterprise. */
+export type Row = [title: string, sub: string, core: Cell, enterprise: Cell];
 
 const groups: { title: string; rows: Row[] }[] = [
   {
@@ -22,11 +22,8 @@ const groups: { title: string; rows: Row[] }[] = [
       ],
       ["Custom Product Page tests", "Split and Rotation tests", true, true],
       ["Bulk actions", "Across countries and apps", true, true],
+      ["Campaign setup and migration", "", "Kickoff call", "Done with your team"],
     ],
-  },
-  {
-    title: "Campaign setup and migration",
-    rows: [["Kickoff call", "", "Done with your team", "Done with your team"]],
   },
   {
     title: "Automation",
@@ -128,7 +125,8 @@ const groups: { title: string; rows: Row[] }[] = [
     rows: [
       ["Price", "", "$149/mo + 2% of spend", "Custom"],
       ["Payment", "", "Card and Invoice", "Card and Invoice"],
-      ["Security review, DPA, custom terms", "", false, true],
+      ["Standard DPA", "", true, true],
+      ["Custom terms, security review", "", false, true],
       ["Early access", "", "Up to 90 days", "Up to 90 days"],
     ],
   },
@@ -146,7 +144,7 @@ export const pricing = {
   },
   showMore: "Show more",
   standard: {
-    name: "Promobile",
+    name: "Core",
     tagline: "For growing apps",
     yearly: "Yearly",
     badge: "Save $298",
@@ -187,7 +185,7 @@ export const pricing = {
     includedTitle: "Everything in Promobile, plus:",
     included: [
       { icon: "person", text: "Dedicated manager, priority support" },
-      { icon: "file", text: "Contract terms: annual contract, invoicing, DPA and security questionnaire" },
+      { icon: "file", text: "Contract terms: annual contract, invoicing, custom DPA terms and security questionnaire" },
       { icon: "key", text: "Access and reliability: SAML SSO and uptime SLA" },
       { icon: "book", text: "Team onboarding: rule migration, campaign setup and training" },
       { icon: "copy", text: "Rule templates built for your portfolio" },
@@ -202,12 +200,9 @@ export const pricing = {
     no: "Not included",
     /** Under the plan's name in the head of the table. */
     notes: {
-      monthly: "$149/mo + 2% of spend",
-      yearly: "$1,490/yr + 2% of spend",
+      standard: "$149/mo + 2% of spend",
       enterprise: "Custom pricing",
     },
-    /** Takes the place of the Price row while the switch is on Yearly. */
-    yearlyPrice: ["Annual billing", "", "$1,490/yr + 2% of spend", "Custom"] as Row,
     groups,
   },
   banner: {
@@ -230,23 +225,23 @@ export const pricing = {
       },
       {
         q: "How is the 2% fee calculated?",
-        a: "2% of the Apple Ads spend in the campaigns Promobile manages during the billing month.",
+        a: "2% of all Apple Ads spend in the accounts connected to Promobile during the billing period, including campaigns you manage manually.",
       },
       {
         q: "When does Enterprise make sense?",
-        a: "When your monthly Apple Ads spend is high (around $10,000 or more), you manage multiple apps or client accounts, or you need an annual contract, invoicing, an SLA or SSO.\n[Talk to sales about volume-based pricing.](#sales)",
+        a: "When your monthly Apple Ads spend is high (around $10,000 or more), you manage multiple apps or client accounts, or you need an annual contract, invoicing, an SLA or SSO. [Talk to sales](#sales) about volume-based pricing.",
       },
       {
         q: "Is there a free trial?",
-        a: "During early access, a limited number of teams get up to 90 days free. [Apply for a free trial during your demo call.](/book-a-demo)",
+        a: "Yes, 30 days for approved teams. Teams moving from another tool can also get our switch offer: up to 90 days free. [Request a trial](#trial).",
       },
       {
         q: "Will my price go up?",
-        a: "No. Your pricing stays at $149/month or $1,490/year plus 2% of ad spend. As your ad spend grows we can discuss a lower percentage for your account.",
+        a: "No. Your pricing stays at $149/month or $1,490/year plus 2% of ad spend. As your ad spend grows we can discuss a lower percentage for your account. If you cancel and subscribe again later, the rates offered at that time apply.",
       },
       {
         q: "Is an MMP required?",
-        a: "No. Subscription platforms and App Store Connect provide revenue data directly.\nAn MMP works as well.",
+        a: "No. Subscription platforms and App Store Connect provide revenue data directly. An MMP works as well.",
       },
       {
         q: "How many people and apps can I add?",

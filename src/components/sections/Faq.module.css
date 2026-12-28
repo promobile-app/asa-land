@@ -11,7 +11,8 @@
   top: calc(var(--header-h) + 44px);
 }
 
-.item + .item {
+.item + .item,
+.compare .item {
   border-top: 1px solid var(--border-subtle);
 }
 
@@ -52,20 +53,19 @@
   white-space: pre-line;
 }
 
-.answer a,
-.answer p button {
+.answer a {
   color: var(--text-accent);
   text-decoration: none;
   cursor: pointer;
   transition: color 0.2s ease;
 }
 
-.answer :is(a, button):focus-visible {
+.answer a:focus-visible {
   border-radius: 4px;
 }
 
 @media (hover: hover) {
-  .answer :is(a, button):hover {
+  .answer a:hover {
     color: var(--accent-hover);
   }
 }
@@ -127,6 +127,14 @@
     padding-bottom: 80px;
   }
 
+  .compare {
+    padding-bottom: 40px;
+  }
+
+  .home .item {
+    border-top: 1px solid var(--border-subtle);
+  }
+
   .head {
     top: calc(var(--header-h) + 16px);
   }
@@ -143,14 +151,15 @@
   }
 
   .sign {
-    width: 16px;
-    height: 16px;
+    width: 20px;
+    height: 20px;
   }
 
   .sign span {
-    left: 2px;
-    top: 7px;
-    width: 12px;
+    left: 3.33px;
+    top: 9.17px;
+    width: 13.33px;
+    height: 1.67px;
   }
 }
 

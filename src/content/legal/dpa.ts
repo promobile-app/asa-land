@@ -4,12 +4,13 @@ export const dpa: LegalDoc = {
   slug: "dpa",
   title: "Data Processing Addendum",
   lede: "How we process personal data on your behalf.",
-  updated: "December 14, 2026",
+  muted: true,
+  updated: "Effective date: December 15, 2026",
   sections: [
     {
       title: "1. Parties and scope",
       body: [
-        `1.1 This Data Processing Addendum ("DPA") forms part of the agreement for the promobile Service between MAS & Co LLC, Yerevan, Armenia ("promobile"), and the business customer identified in the account or Order ("Customer"). It applies when promobile processes personal data in Customer Data on the Customer's behalf ("Customer Personal Data"). It applies to the Standard Plan and Enterprise.`,
+        `1.1 This Data Processing Addendum ("DPA") forms part of the agreement for the promobile Service between MAS & Co LLC, Yerevan, Armenia ("promobile"), and the business customer identified in the account or Order ("Customer"). It applies when promobile processes personal data in Customer Data on the Customer's behalf ("Customer Personal Data"). It applies to the Core Plan and Enterprise.`,
         "1.2 The Customer is the controller and promobile is its processor. If the Customer acts as a processor, the Customer is responsible for obtaining the controller's authorization and relaying its lawful instructions. In that case promobile acts as a sub-processor. The [Privacy Policy](/legal/privacy) describes separate processing for which promobile is an independent controller.",
         "1.3 The parties comply with the data protection laws applicable to their respective processing, including the EU GDPR, UK GDPR and Swiss FADP where applicable. Mandatory transfer terms take precedence where they apply. This DPA controls conflicts about the processing of Customer Personal Data. An Enterprise Order may supplement this DPA consistently with applicable law.",
       ],

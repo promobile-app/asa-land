@@ -32,10 +32,8 @@ export default async function LegalLayout({
       <Nav nav={c.nav} dock={false} />
 
       <main className="wrap">
-        <p className={s.crumb}>{c.legal.title}</p>
         <div className={s.intro}>
           <h1 className="h-hero">{c.legal.title}</h1>
-          <p>{c.legal.lede}</p>
         </div>
 
         <div className={s.content}>

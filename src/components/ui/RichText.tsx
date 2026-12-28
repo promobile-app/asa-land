@@ -10,6 +10,7 @@ const SAFE = /^(https?:\/\/|mailto:|\/|#)/i;
 /**
  * Plain text with `[label](href)` links, and with `emphasis` also `**bold**`
  * and `*italic*`. `actions` turns a link into a button: the key is its href.
+ * It stays an `<a>`, because a `<button>` cannot wrap inside a line of text.
  */
 export function RichText({
   children,
@@ -31,9 +32,22 @@ export function RichText({
     const action = actions?.[href];
     if (action) {
       return (
-        <button key={i} type="button" onClick={action}>
+        <a
+          key={i}
+          href={href}
+          role="button"
+          onClick={(e) => {
+            e.preventDefault();
+            action();
+          }}
+          onKeyDown={(e) => {
+            if (e.key !== " ") return;
+            e.preventDefault();
+            action();
+          }}
+        >
           {label}
-        </button>
+        </a>
       );
     }
     if (!SAFE.test(href)) return label;

@@ -6,11 +6,9 @@ import s from "./Pricing.module.css";
 export function CompareTable({
   copy,
   plans,
-  yearly,
 }: {
   copy: typeof pricing.table;
   plans: Plan[];
-  yearly: boolean;
 }) {
   return (
     <section className={`wrap sec ${s.compare}`} aria-labelledby="plans-title">
@@ -44,21 +42,19 @@ export function CompareTable({
                 <span>{group.title}</span>
               </th>
             </tr>
-            {group.rows
-              .map((row) => (yearly && row[0] === "Price" ? copy.yearlyPrice : row))
-              .map(([title, sub, ...cells]) => (
-                <tr key={title}>
-                  <th scope="row">
-                    <RichText>{title}</RichText>
-                    {sub && <span className={s.sub}>{sub}</span>}
-                  </th>
-                  {cells.map((value, i) => (
-                    <td key={i}>
-                      <Value value={value} yes={copy.yes} no={copy.no} />
-                    </td>
-                  ))}
-                </tr>
-              ))}
+            {group.rows.map(([title, sub, ...cells]) => (
+              <tr key={title}>
+                <th scope="row">
+                  <RichText>{title}</RichText>
+                  {sub && <span className={s.sub}>{sub}</span>}
+                </th>
+                {cells.map((value, i) => (
+                  <td key={i}>
+                    <Value value={value} yes={copy.yes} no={copy.no} />
+                  </td>
+                ))}
+              </tr>
+            ))}
           </tbody>
         ))}
       </table>

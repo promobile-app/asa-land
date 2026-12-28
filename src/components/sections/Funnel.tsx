@@ -33,9 +33,12 @@ export type ScenesProps = {
 export function Funnel({
   copy,
   Scenes,
+  large = false,
 }: {
   copy: Content["funnel"];
   Scenes: ComponentType<ScenesProps>;
+  /** Keeps the sizes of 1440 at 1280, as the comparisons do in the design. */
+  large?: boolean;
 }) {
   const [active, setActive] = useState(0);
   const [held, setHeld] = useState(false);
@@ -112,7 +115,7 @@ export function Funnel({
     <section
       ref={section}
       id="why"
-      className={`wrap sec ${s.funnel}`}
+      className={`wrap sec ${s.funnel} ${large ? s.large : ""}`}
       aria-labelledby={`${baseId}-title`}
     >
       <div>

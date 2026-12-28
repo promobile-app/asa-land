@@ -1,6 +1,6 @@
 /**
  * The comparison pages, /vs and /vs/<slug>, in English like the legal texts.
- * `[label](href)` links are honoured in the answers.
+ * `[label](href)` links are honoured in the answers; `#trial` opens the wait list.
  *
  * Competitor figures are the ones each vendor publishes; CHECKED is the day they
  * were last read. What is said about our own price and trial repeats /pricing
@@ -25,6 +25,8 @@ export type ComparePage = {
     columns: [string, string];
     groups: { title: string; rows: CompareRow[] }[];
     note: string;
+    /** The design sets this table smaller at 1280 and lower on the phone. */
+    compact?: boolean;
   };
   price: {
     columns: [string, string];
@@ -37,7 +39,7 @@ export type ComparePage = {
   priceLede?: string;
 };
 
-const CHECKED = "17 November 2026";
+const CHECKED = "15 December 2026";
 
 /** Shown muted: the vendor says nothing about it. */
 export const notPublished = "Not published";
@@ -49,7 +51,7 @@ const refresh = "Every 6 hours, campaigns live";
 const history = "90 days daily + 30 days hourly";
 const monthly = "$149/mo + 2% of spend";
 const annual = "$1,490/yr + 2% of spend";
-const trial = "Up to 90 days";
+const trial = "30 days";
 
 const bothAnswer =
   "Yes, while you evaluate. Your campaigns stay in your Apple Ads account. Keep automations on in one tool only, so one system changes your bids.";
@@ -94,7 +96,7 @@ export const compare = {
   },
   table: {
     feature: "Feature",
-    ours: "Promobile",
+    ours: "Promobile Core",
     price: monthly,
     yes: "Yes",
     no: "No",
@@ -130,10 +132,10 @@ export const compare = {
   },
   price: {
     title: "What it costs",
-    lede: "Every feature on one plan, at any spend. Enterprise adds a custom rate, an SLA and a specialist who can run your campaigns. Apple Ads spend is billed by Apple.",
+    lede: "Every feature on one plan, at any spend. Enterprise adds a custom rate, an SLA and a specialist who can run your campaigns. Apple Ads spend is billed by Apple. Details on the pricing page.",
     link: "See pricing",
-    columns: ["Promobile", "Promobile Enterprise"],
-    /** Each row's name, then Promobile and Promobile Enterprise. */
+    columns: ["Promobile Core", "Promobile Enterprise"],
+    /** Each row's name, then Core and Enterprise. */
     rows: [
       ["Free trial", trial, trial],
       ["Price", monthly, "Custom rate"],
@@ -162,7 +164,7 @@ export const compare = {
     chips: ["Campaigns", "Keywords", "Bids", "Rules"],
   },
   banner: {
-    title: "Early access up to 90 days",
+    title: "Switch offer: up to 90 days of free trial",
     text: "Book a 30-minute walkthrough with your own campaign data",
   },
   faq: {
@@ -174,7 +176,7 @@ export const compare = {
       },
       {
         q: "Is there a free trial?",
-        a: "Yes, up to 90 days during early access with no cap on ad spend.",
+        a: "Yes, 30 days for approved teams. Teams moving from another tool can also get our switch offer: up to 90 days free. [Request a trial](#trial).",
       },
       { q: "What does the plan include?", a: "All features in one plan." },
       {
@@ -229,7 +231,7 @@ const asapty: ComparePage = {
           ["SKAG (one keyword per ad group)", true, true, true],
           ["Keyword discovery campaigns", true, true, true],
           ["Automatic campaign split by country", true, np, np],
-          ["Custom Product Page testing", "Coming soon", np, true],
+          ["Custom Product Page testing", "Yes", np, true],
           ["Bulk actions", true, true, true],
         ],
       },
@@ -269,7 +271,7 @@ const asapty: ComparePage = {
           ["Revenue from MMPs", true, true, true],
           ["Revenue from subscription platforms", true, true, true],
           ["MMP required", "No", "No", "No"],
-          ["Cohort window", "Up to D370", "Window not published", "Window not published"],
+          ["Cohort window", "Up to D370", np, np],
         ],
       },
       {
@@ -324,16 +326,17 @@ const asapty: ComparePage = {
           ["Monthly billing", monthly, "Free up to $10K/mo spend, then $200/mo", "From $400/mo"],
           ["Annual billing", annual, np, np],
           ["Ad spend limit", "Unlimited", np, np],
-          ["Free trial", trial, "2 weeks above $10K/\u200Bmo spend", "2 weeks"],
+          ["Free trial", trial, ">$10K/mo – 2 weeks free trial\n<$10K/mo – for free", "2 weeks"],
         ],
       },
     ],
-    note: `Asapty data checked ${CHECKED}`,
+    note: `Sources: Asapty pricing, checked ${CHECKED}.`,
+    compact: true,
   },
   price: {
     columns: ["Asapty Pro", "Asapty Growth"],
     rows: [
-      [np, "2 weeks"],
+      ["2 weeks", "2 weeks"],
       ["Free up to $10K/mo spend, then $200/mo", "From $400/mo"],
       [np, np],
       ["Partly", "Partly"],
@@ -352,12 +355,12 @@ const splitmetrics: ComparePage = {
       "Promobile vs SplitMetrics Acquire, feature by feature: automation, bidding, revenue cohorts, keyword data, service and price.",
   },
   hero: {
-    eyebrow: "Promobile vs Splitmetrics Acquire",
-    title: "Looking for a Splitmetrics Acquire alternative for Apple Ads?",
+    eyebrow: "Promobile vs SplitMetrics Acquire",
+    title: "Looking for a SplitMetrics Acquire alternative for Apple Ads?",
   },
   table: {
     title: "Promobile vs SplitMetrics Acquire",
-    columns: ["Splitmetrics Acquire Starter", "Splitmetrics Acquire Enterprise"],
+    columns: ["SplitMetrics Acquire Starter", "SplitMetrics Acquire Enterprise"],
     groups: [
       {
         title: "Campaign setup",
@@ -477,10 +480,10 @@ const splitmetrics: ComparePage = {
         ],
       },
     ],
-    note: `SplitMetrics data checked ${CHECKED}`,
+    note: `Sources: SplitMetrics pricing and help pages, checked ${CHECKED}.`,
   },
   price: {
-    columns: ["Splitmetrics Acquire Starter", "Splitmetrics Acquire Enterprise"],
+    columns: ["SplitMetrics Acquire Starter", "SplitMetrics Acquire Enterprise"],
     rows: [
       ["Free plan, no time limit", np],
       ["Free up to $25K/mo spend", "By quote"],
@@ -624,7 +627,7 @@ const apptweak: ComparePage = {
         ],
       },
     ],
-    note: `AppTweak data checked ${CHECKED}`,
+    note: `Sources: AppTweak pricing and product page, checked ${CHECKED}.`,
   },
   price: {
     columns: ["Campaign Manager (Manage)", "Campaign Manager (Enterprise)"],
@@ -643,12 +646,12 @@ const apptweak: ComparePage = {
     a: "Yes, while you evaluate. Keep automations on in one tool only, so one system changes your bids.",
   },
   priceLede:
-    "Every feature on one plan, at any spend. Enterprise adds a custom rate, a dedicated manager and an SLA. Apple Ads spend is billed by Apple.",
+    "Every feature on one plan, at any spend. Enterprise adds a custom rate, a dedicated manager and an SLA. Apple Ads spend is billed by Apple. Details on the pricing page.",
 };
 
 const mobileaction: ComparePage = {
   slug: "mobileaction",
-  name: "Mobile Action",
+  name: "MobileAction",
   product: "MobileAction CMP",
   meta: {
     title: "MobileAction CMP alternative for Apple Ads — Promobile",
@@ -661,7 +664,7 @@ const mobileaction: ComparePage = {
   },
   table: {
     title: "Promobile vs MobileAction CMP",
-    columns: ["Mobile Action CMP Free", "Mobile Action CMP Enterprise"],
+    columns: ["MobileAction CMP Free", "MobileAction CMP Enterprise"],
     groups: [
       {
         title: "Campaign setup",
@@ -778,10 +781,10 @@ const mobileaction: ComparePage = {
         ],
       },
     ],
-    note: `MobileAction data checked ${CHECKED}`,
+    note: `Sources: MobileAction pricing, checked ${CHECKED}.`,
   },
   price: {
-    columns: ["Mobile Action CMP Free", "Mobile Action CMP Enterprise"],
+    columns: ["MobileAction CMP Free", "MobileAction CMP Enterprise"],
     rows: [
       ["Free plan", "Limited-time trial"],
       ["Free up to $10K/mo spend", "By quote"],

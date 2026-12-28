@@ -66,11 +66,11 @@ export default async function ComparisonPage({ params }: Props) {
       <CompareHero eyebrow={page.hero.eyebrow} title={page.hero.title} />
       <Different />
       <CompareTable table={page.table} prices={page.price.rows[1]} />
-      <Funnel copy={compare.team} Scenes={TeamScenes} />
+      <Funnel copy={compare.team} Scenes={TeamScenes} large />
       <Cost price={page.price} lede={page.priceLede} />
       <Migrate slug={page.slug} name={page.name} />
       <DemoBanner />
-      <Faq copy={{ title: compare.faq.title, items: questions }} />
+      <Faq copy={{ title: compare.faq.title, items: questions }} variant="compare" />
     </>
   );
 }

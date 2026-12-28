@@ -4,7 +4,7 @@ export const privacy: LegalDoc = {
   slug: "privacy",
   title: "Privacy Policy",
   lede: "What data we collect, why we collect it and how you can control it.",
-  updated: "December 14, 2026",
+  updated: "Effective date: December 15, 2026",
   sections: [
     {
       title: "1. Who we are and what this Policy covers",
@@ -20,7 +20,7 @@ export const privacy: LegalDoc = {
         "2.1 Website visitors. When you book a demo, request a trial or contact us: typically name, work email, company, app link and message. The demo workspace uses sample data and needs no signup.",
         "2.2 Account and Workspace. Name, work email, password (stored only as a salted hash), timezone, role (Owner, Admin, Member or Viewer), app assignments, and the emails of people you invite (invitations expire in 7 days). Where we offer sign-in through a third-party identity provider, we receive the identifiers it shares.",
         "2.3 Billing. Payments are handled by our Billing Provider (defined in our Terms), our merchant of record, unless your Enterprise Order specifies a different arrangement. At checkout it collects your billing name and address, company name and tax ID where applicable, and card details. We pass it your name, email, plan and billed usage. We store subscription status, billing email, the card's last 4 digits and expiry, invoice references and the Spend used to compute the Usage Fee. We never receive full card numbers.",
-        "2.4 Apple Ads access data. Depending on how you connect: the fact that you invited our service user connect@promobile.app with an API role; API credentials you generated yourself; or, where we offer Apple's authorization flow, the access token and account identifiers Apple returns for the access level you selected. All are encrypted at rest. We never receive your Apple ID password.",
+        "2.4 Apple Ads access data. Depending on how you connect: the fact that you invited our service user connect@promobile.app with an API role; API credentials you generated yourself; or, where we offer Apple’s authorization flow, the access token and account identifiers Apple returns for the access level you selected. All are encrypted at rest. We never receive your Apple ID password.",
         "2.5 Apple Ads Data. Once connected, we sync every organization and campaign group visible through the access you granted: campaigns, ad groups, keywords, negatives, search terms, Custom Product Page assignments, performance metrics and change history — structure first, then 90 days of reports, then continuously. This is business data about campaigns, aggregated by Apple; it contains no names, device IDs or other identifiers of App Store users.",
         "2.6 Integration Data. If you connect a measurement partner, subscription-analytics provider, App Store Connect or your own backend, we receive the events you configure (installs, trials, purchases, renewals, refunds) with bundle ID, timestamp, transaction ID and optional revenue and attribution IDs. These come from your own products and providers and may contain end-user identifiers such as provider user IDs, IDFV/IDFA or country. We process personal data in those events on your behalf under the DPA. You're responsible for a lawful basis, for end-user disclosures and, where events contain device identifiers, for the App Tracking Transparency permission Apple's terms require before those identifiers are used for attribution. Don't send us identifiers you aren't allowed to use. Tokens, keys and webhook secrets are stored encrypted.",
         "2.7 Support and communications. Messages you send through the in-app messenger (run by Intercom), by email or other channels we offer, with timestamps.",
@@ -43,6 +43,7 @@ export const privacy: LegalDoc = {
       body: [
         "4.1 Under the GDPR and UK GDPR we rely on:",
         {
+          columns: "2fr 3fr",
           head: ["Purpose (section 3.1)", "Legal basis"],
           rows: [
             [
@@ -77,6 +78,7 @@ export const privacy: LegalDoc = {
       body: [
         "5.1 We provide business customers with information about the sub-processors that handle personal data on their behalf under the DPA. Customers can request the list applicable to their Service, including locations and relevant transfer safeguards, at [privacy@promobile.app](mailto:privacy@promobile.app). We notify Workspace Owners at least 10 business days before giving a new or replacement sub-processor access to that data. You may object under the DPA. The table below also describes providers we use for activities for which we act as controller.",
         {
+          columns: "1fr 1.8fr 1.4fr",
           head: ["Recipient", "Purpose", "Role and location"],
           rows: [
             [
@@ -111,7 +113,7 @@ export const privacy: LegalDoc = {
             ],
           ],
         },
-        "5.2 Apple Inc. We read data from and send instructions to Apple through the Apple Ads API under the authorization you granted. Where we offer Apple's authorization flow, Apple handles your sign-in and shares with us an access token and the account identifiers needed to act at the access level you selected. Apple is an independent controller of what it collects through Apple Ads, under its own terms and privacy policy ([apple.com/legal/privacy](https://apple.com/legal/privacy)): it may use account details, ad content, campaign settings and usage data to operate and improve Apple Ads, including to train machine-learning models, and may keep those records after you stop using Apple Ads. We may share your business contact details and the scope of your authorization with Apple so it can verify that promobile is authorized to act on your account.",
+        "5.2 Apple Inc. We read data from and send instructions to Apple through the Apple Ads API under the authorization you granted. Where we offer Apple’s authorization flow, Apple handles your sign-in and shares with us an access token and the account identifiers needed to act at the access level you selected. Apple is an independent controller of what it collects through Apple Ads, under its own terms and privacy policy ([apple.com/legal/privacy](https://apple.com/legal/privacy)): it may use account details, ad content, campaign settings and usage data to operate and improve Apple Ads, including to train machine-learning models, and may keep those records after you stop using Apple Ads. We may share your business contact details and the scope of your authorization with Apple so it can verify that promobile is authorized to act on your account.",
         "5.3 Integrations you connect. At your direction we pull data from, or receive data sent by, measurement partners, subscription-analytics providers, App Store Connect and your own backend, under each provider's terms; you're responsible for authorizing that sharing.",
         "5.4 Destinations you choose. At your direction we send reports and alerts to the email addresses, Slack webhook and custom webhook endpoints you configure and, where available, expose your Workspace data to a third-party AI assistant you connect through an MCP-compatible connection. That destination's terms then apply.",
         "5.5 Legal and corporate. We may disclose data to comply with law or a lawful request from a public authority, to enforce our Terms, to protect the rights and safety of promobile, our customers or others, and to a successor in a merger or asset sale, who'll be bound by this Policy.",
@@ -130,6 +132,7 @@ export const privacy: LegalDoc = {
       title: "7. Retention",
       body: [
         {
+          columns: "2fr 3fr",
           head: ["Category", "How long we keep it"],
           rows: [
             [
@@ -174,7 +177,7 @@ export const privacy: LegalDoc = {
             ],
           ],
         },
-        "7.2 If you revoke access in Apple Ads or unlink an account in promobile Settings, syncing stops. Collected history is handled under the retention periods above and any return or deletion instruction under the DPA. Backups are purged within 35 days of deletion. Deleting your promobile account doesn't delete data held by Apple, your integration providers or our Billing Provider under their own policies.",
+        "7.1 If you revoke access in Apple Ads or unlink an account in promobile Settings, syncing stops. Collected history is handled under the retention periods above and any return or deletion instruction under the DPA. Backups are purged within 35 days of deletion. Deleting your promobile account doesn't delete data held by Apple, your integration providers or our Billing Provider under their own policies.",
       ],
     },
     {

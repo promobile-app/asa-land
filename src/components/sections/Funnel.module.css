@@ -189,8 +189,14 @@
     gap: 40px;
   }
 
-  .button {
+  .funnel:not(.large) .button {
     font-size: 16px;
     line-height: 24px;
+  }
+
+  .large {
+    --section-padding: 120px;
+    --body: 16px;
+    --body-lh: 24px;
   }
 }
